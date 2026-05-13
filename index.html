@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevClub Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">DevClub Store</div>
+        <nav>
+            <ul>
+                <li>HOME</li>
+                <li>PRODUCTS</li>
+                <li>CONTACTS</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="bg-circles">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+
+        <div class="list">
+            <div class="item active">
+                <div class="product img">
+                    <img src="img/apple-watch.png" alt="Apple Watch">
+                </div>
+                <div class="content">
+                    <p class="product tag">New release</p>
+                    <p class="product name">Apple Watch Series 10</p>
+                    <p class="description">
+                        The Apple Watch Series 10 combines powerful performance, advanced health tracking, and a sleek
+                        modern design. Stay connected, monitor your fitness, and enjoy all-day comfort with a brighter
+                        display and faster experience — perfect for everyday life.
+                    </p>
+                    <button>Learn more</button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="product img">
+                    <img src="img/vision-pro.png" alt="Vision Pro">
+                </div>
+                <div class="content">
+                    <p class="product tag">High Performance</p>
+                    <p class="product name">Vision Pro</p>
+                    <p class="description">
+                        The Vision Pro delivers an immersive mixed reality experience with stunning visuals, intuitive
+                        controls, and powerful performance. Work, watch, and connect in a whole new way with
+                        cutting-edge spatial computing technology.
+                    </p>
+                    <button>Learn more</button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="product img">
+                    <img src="img/air-pods.png" alt="Air Pods Max">
+                </div>
+                <div class="content">
+                    <p class="product tag">Premium Sound</p>
+                    <p class="product name">Air Pods Max</p>
+                    <p class="description">
+                        The AirPods Max combine premium sound quality, active noise cancellation, and a comfortable
+                        over-ear design. Enjoy immersive audio, crystal-clear calls, and seamless connectivity
+                        across your Apple devices.
+                    </p>
+                    <button>Learn more</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="arrows">
+            <button class="arrow-btn" id="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                </svg>
+            </button>
+            <button class="arrow-btn" id="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="indicators">
+            <div class="numbers" id="current">01</div>
+            <div class="dots">
+                <div class="dot active" data-slide="0"></div>
+                <div class="dot" data-slide="1"></div>
+                <div class="dot" data-slide="2"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
